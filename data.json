@@ -1,6 +1,6 @@
 {
- "date": "2026-11-29",
- "genere_le": "2026-11-29T06:34+00:00",
+ "date": "2026-11-30",
+ "genere_le": "2026-11-30T06:23+00:00",
  "criteres": {
   "prix_min_eur": 10000,
   "prix_max_eur": 15990,
@@ -22,8 +22,8 @@
   }
  },
  "semaine": {
-  "debut": "2026-11-23",
-  "fin": "2026-11-29"
+  "debut": "2026-11-24",
+  "fin": "2026-11-30"
  },
  "modeles": {
   "golf7gti": {
@@ -53,8 +53,8 @@
    "prix_min": 13999,
    "prix_median": 25770.0,
    "arrivees": 0,
-   "vendues": 2,
-   "baisses_prix": 3
+   "vendues": 1,
+   "baisses_prix": 1
   }
  },
  "vehicules": [
@@ -123,7 +123,7 @@
    "criteres": "hors",
    "photo": "https://img.classistatic.de/api/v1/mo-prod/images/e5/e5e07be6-6b54-4d7a-97e0-1c473e826bf7?rule=mo-1600",
    "premiere_vue": "2026-11-18",
-   "derniere_vue": "2026-11-29",
+   "derniere_vue": "2026-11-30",
    "actif": true,
    "retiree_le": null,
    "historique_prix": [
@@ -295,7 +295,7 @@
    "criteres": "hors",
    "photo": "https://img.classistatic.de/api/v1/mo-prod/images/b3/b3c41e8d-dce2-4664-8d27-7be90d7445c1?rule=mo-1600",
    "premiere_vue": "2026-11-18",
-   "derniere_vue": "2026-11-29",
+   "derniere_vue": "2026-11-30",
    "actif": true,
    "retiree_le": null,
    "historique_prix": [
@@ -905,7 +905,7 @@
    "criteres": "hors",
    "photo": "https://img.classistatic.de/api/v1/mo-prod/images/68/68689ebd-5bd4-406e-b808-6b5c0eb75919?rule=mo-1600",
    "premiere_vue": "2026-11-18",
-   "derniere_vue": "2026-11-29",
+   "derniere_vue": "2026-11-30",
    "actif": true,
    "retiree_le": null,
    "historique_prix": [
@@ -947,7 +947,7 @@
    "criteres": "hors",
    "photo": "https://img.classistatic.de/api/v1/mo-prod/images/79/794402e3-0a09-4353-8979-95ccaacf87a5?rule=mo-1600",
    "premiere_vue": "2026-11-18",
-   "derniere_vue": "2026-11-29",
+   "derniere_vue": "2026-11-30",
    "actif": true,
    "retiree_le": null,
    "historique_prix": [
@@ -1031,7 +1031,7 @@
    "criteres": "hors",
    "photo": "https://img.classistatic.de/api/v1/mo-prod/images/d6/d6577bc2-03c1-4336-9a4a-931b06738f6a?rule=mo-1600",
    "premiere_vue": "2026-11-18",
-   "derniere_vue": "2026-11-29",
+   "derniere_vue": "2026-11-30",
    "actif": true,
    "retiree_le": null,
    "historique_prix": [
@@ -1073,7 +1073,7 @@
    "criteres": "hors",
    "photo": "https://img.classistatic.de/api/v1/mo-prod/images/39/39b69dd5-e02f-4cb8-b172-c4b1d8d466a8?rule=mo-1600",
    "premiere_vue": "2026-11-18",
-   "derniere_vue": "2026-11-29",
+   "derniere_vue": "2026-11-30",
    "actif": true,
    "retiree_le": null,
    "historique_prix": [
@@ -2183,18 +2183,6 @@
    "type": "retrait",
    "url": "https://suchen.mobile.de/fahrzeuge/details.html?id=52979392800800",
    "texte": "Retirée (probablement vendue) : Leon Cupra 2023, 22 950 €, après 19 j en ligne (Dick Automobile)"
-  },
-  {
-   "date": "2026-11-15",
-   "type": "baisse",
-   "url": "https://suchen.mobile.de/fahrzeuge/details.html?id=51738589821760",
-   "texte": "Baisse de prix : Leon Cupra 2024, 23 350 € -> 22 950 € (Dick Automobile)"
-  },
-  {
-   "date": "2026-11-15",
-   "type": "retrait",
-   "url": "https://suchen.mobile.de/fahrzeuge/details.html?id=439697453",
-   "texte": "Retirée (probablement vendue) : Golf 7 GTI 2015, 18 999 €, après au moins 32 j en ligne (CAR-Riesling)"
   }
  ],
  "sources": [
@@ -2203,18 +2191,13 @@
    "nom": "CAR-Riesling",
    "ville": "Stuttgart",
    "url": "https://home.mobile.de/AUTORIESLING",
-   "verdict": "ok",
-   "message": "16 annonces, volume normal.",
+   "verdict": "attention",
+   "message": "lecture partielle (0 lues sur 15 affichées) : les annonces non revues ne sont comptées vendues qu'après 3 jours d'absence.",
    "en_stock": 16,
    "arrivees": 0,
    "vendues": 0,
    "baisses_prix": 0,
    "volumes": [
-    {
-     "date": "2026-10-30",
-     "uniques": 16,
-     "etat": "ok"
-    },
     {
      "date": "2026-10-31",
      "uniques": 16,
@@ -2359,6 +2342,11 @@
      "date": "2026-11-29",
      "uniques": 16,
      "etat": "ok"
+    },
+    {
+     "date": "2026-11-30",
+     "uniques": 15,
+     "etat": "incomplet"
     }
    ]
   },
@@ -2367,18 +2355,13 @@
    "nom": "Fahrzeugpark Siegen",
    "ville": "Siegen",
    "url": "https://home.mobile.de/FAHRZEUGPARKSIEGEN",
-   "verdict": "ok",
-   "message": "9 annonces, volume normal.",
+   "verdict": "attention",
+   "message": "lecture partielle (0 lues sur 9 affichées) : les annonces non revues ne sont comptées vendues qu'après 3 jours d'absence.",
    "en_stock": 9,
    "arrivees": 0,
    "vendues": 0,
    "baisses_prix": 0,
    "volumes": [
-    {
-     "date": "2026-10-30",
-     "uniques": 9,
-     "etat": "ok"
-    },
     {
      "date": "2026-10-31",
      "uniques": 9,
@@ -2523,6 +2506,11 @@
      "date": "2026-11-29",
      "uniques": 9,
      "etat": "ok"
+    },
+    {
+     "date": "2026-11-30",
+     "uniques": 9,
+     "etat": "incomplet"
     }
    ]
   },
@@ -2534,15 +2522,10 @@
    "verdict": "ok",
    "message": "21 annonces, volume normal.",
    "en_stock": 21,
-   "arrivees": 0,
-   "vendues": 1,
+   "arrivees": 1,
+   "vendues": 2,
    "baisses_prix": 0,
    "volumes": [
-    {
-     "date": "2026-10-30",
-     "uniques": 18,
-     "etat": "ok"
-    },
     {
      "date": "2026-10-31",
      "uniques": 21,
@@ -2687,6 +2670,11 @@
      "date": "2026-11-29",
      "uniques": 21,
      "etat": "ok"
+    },
+    {
+     "date": "2026-11-30",
+     "uniques": 21,
+     "etat": "ok"
     }
    ]
   },
@@ -2702,11 +2690,6 @@
    "vendues": 0,
    "baisses_prix": 0,
    "volumes": [
-    {
-     "date": "2026-10-30",
-     "uniques": 39,
-     "etat": "incomplet"
-    },
     {
      "date": "2026-10-31",
      "uniques": 40,
@@ -2851,6 +2834,11 @@
      "date": "2026-11-29",
      "uniques": 40,
      "etat": "ok"
+    },
+    {
+     "date": "2026-11-30",
+     "uniques": 40,
+     "etat": "ok"
     }
    ]
   },
@@ -2866,11 +2854,6 @@
    "vendues": 0,
    "baisses_prix": 0,
    "volumes": [
-    {
-     "date": "2026-10-30",
-     "uniques": 38,
-     "etat": "incomplet"
-    },
     {
      "date": "2026-10-31",
      "uniques": 38,
@@ -3015,6 +2998,11 @@
      "date": "2026-11-29",
      "uniques": 38,
      "etat": "incomplet"
+    },
+    {
+     "date": "2026-11-30",
+     "uniques": 38,
+     "etat": "incomplet"
     }
    ]
   },
@@ -3023,18 +3011,13 @@
    "nom": "Haas Automobile",
    "ville": "Ebersdorf b. Coburg",
    "url": "https://home.mobile.de/HAASAUTOMOBILE",
-   "verdict": "panne",
-   "message": "source illisible ce matin : aucune annonce récupérée. Ce n'est pas un marché calme.",
+   "verdict": "attention",
+   "message": "lecture partielle (mobile.de a servi plusieurs versions des pages pendant la lecture) : les annonces non revues ne sont comptées vendues qu'après 3 jours d'absence.",
    "en_stock": 78,
    "arrivees": 0,
    "vendues": 0,
    "baisses_prix": 0,
    "volumes": [
-    {
-     "date": "2026-10-30",
-     "uniques": 61,
-     "etat": "incomplet"
-    },
     {
      "date": "2026-10-31",
      "uniques": 60,
@@ -3179,6 +3162,11 @@
      "date": "2026-11-29",
      "uniques": 0,
      "etat": "erreur"
+    },
+    {
+     "date": "2026-11-30",
+     "uniques": 58,
+     "etat": "incomplet"
     }
    ]
   },
@@ -3188,17 +3176,12 @@
    "ville": "Bebra",
    "url": "https://home.mobile.de/DICK-AUTOMOBILE",
    "verdict": "attention",
-   "message": "lecture partielle (3 page(s) illisible(s)) : les annonces non revues ne sont comptées vendues qu'après 3 jours d'absence.",
+   "message": "lecture partielle (2 page(s) illisible(s)) : les annonces non revues ne sont comptées vendues qu'après 3 jours d'absence.",
    "en_stock": 305,
    "arrivees": 16,
-   "vendues": 103,
-   "baisses_prix": 34,
+   "vendues": 59,
+   "baisses_prix": 12,
    "volumes": [
-    {
-     "date": "2026-10-30",
-     "uniques": 227,
-     "etat": "incomplet"
-    },
     {
      "date": "2026-10-31",
      "uniques": 273,
@@ -3343,6 +3326,11 @@
      "date": "2026-11-29",
      "uniques": 259,
      "etat": "incomplet"
+    },
+    {
+     "date": "2026-11-30",
+     "uniques": 264,
+     "etat": "incomplet"
     }
    ]
   },
@@ -3405,6 +3393,11 @@
     },
     {
      "date": "2026-11-29",
+     "uniques": 24,
+     "etat": "incomplet"
+    },
+    {
+     "date": "2026-11-30",
      "uniques": 24,
      "etat": "incomplet"
     }
@@ -3471,6 +3464,11 @@
      "date": "2026-11-29",
      "uniques": 249,
      "etat": "incomplet"
+    },
+    {
+     "date": "2026-11-30",
+     "uniques": 247,
+     "etat": "incomplet"
     }
    ]
   },
@@ -3535,6 +3533,11 @@
      "date": "2026-11-29",
      "uniques": 175,
      "etat": "incomplet"
+    },
+    {
+     "date": "2026-11-30",
+     "uniques": 175,
+     "etat": "incomplet"
     }
    ]
   },
@@ -3544,7 +3547,7 @@
    "ville": "Alzey",
    "url": "https://home.mobile.de/CREUSEN",
    "verdict": "attention",
-   "message": "lecture partielle (4 page(s) illisible(s)) : les annonces non revues ne sont comptées vendues qu'après 3 jours d'absence.",
+   "message": "lecture partielle (5 page(s) illisible(s)) : les annonces non revues ne sont comptées vendues qu'après 3 jours d'absence.",
    "en_stock": 164,
    "arrivees": 7,
    "vendues": 0,
@@ -3599,6 +3602,11 @@
      "date": "2026-11-29",
      "uniques": 117,
      "etat": "incomplet"
+    },
+    {
+     "date": "2026-11-30",
+     "uniques": 98,
+     "etat": "incomplet"
     }
    ]
   },
@@ -3608,7 +3616,7 @@
    "ville": "Fritzlar",
    "url": "https://home.mobile.de/AUTOHAUS-RANGE",
    "verdict": "attention",
-   "message": "lecture partielle (21 lues sur 254 affichées) : les annonces non revues ne sont comptées vendues qu'après 3 jours d'absence.",
+   "message": "lecture partielle (3 page(s) illisible(s)) : les annonces non revues ne sont comptées vendues qu'après 3 jours d'absence.",
    "en_stock": 247,
    "arrivees": 0,
    "vendues": 0,
@@ -3663,6 +3671,11 @@
      "date": "2026-11-29",
      "uniques": 242,
      "etat": "incomplet"
+    },
+    {
+     "date": "2026-11-30",
+     "uniques": 186,
+     "etat": "incomplet"
     }
    ]
   },
@@ -3674,9 +3687,9 @@
    "verdict": "attention",
    "message": "lecture partielle (2 page(s) illisible(s)) : les annonces non revues ne sont comptées vendues qu'après 3 jours d'absence.",
    "en_stock": 105,
-   "arrivees": 5,
-   "vendues": 6,
-   "baisses_prix": 50,
+   "arrivees": 4,
+   "vendues": 5,
+   "baisses_prix": 49,
    "volumes": [
     {
      "date": "2026-11-19",
@@ -3725,6 +3738,11 @@
     },
     {
      "date": "2026-11-29",
+     "uniques": 80,
+     "etat": "incomplet"
+    },
+    {
+     "date": "2026-11-30",
      "uniques": 80,
      "etat": "incomplet"
     }
@@ -3791,6 +3809,11 @@
      "date": "2026-11-29",
      "uniques": 97,
      "etat": "incomplet"
+    },
+    {
+     "date": "2026-11-30",
+     "uniques": 97,
+     "etat": "incomplet"
     }
    ]
   },
@@ -3802,7 +3825,7 @@
    "verdict": "attention",
    "message": "lecture partielle (5 page(s) illisible(s)) : les annonces non revues ne sont comptées vendues qu'après 3 jours d'absence.",
    "en_stock": 101,
-   "arrivees": 19,
+   "arrivees": 0,
    "vendues": 0,
    "baisses_prix": 0,
    "volumes": [
@@ -3855,6 +3878,11 @@
      "date": "2026-11-29",
      "uniques": 60,
      "etat": "incomplet"
+    },
+    {
+     "date": "2026-11-30",
+     "uniques": 60,
+     "etat": "incomplet"
     }
    ]
   },
@@ -3868,7 +3896,7 @@
    "en_stock": 142,
    "arrivees": 1,
    "vendues": 0,
-   "baisses_prix": 1,
+   "baisses_prix": 0,
    "volumes": [
     {
      "date": "2026-11-19",
@@ -3917,6 +3945,11 @@
     },
     {
      "date": "2026-11-29",
+     "uniques": 120,
+     "etat": "incomplet"
+    },
+    {
+     "date": "2026-11-30",
      "uniques": 120,
      "etat": "incomplet"
     }
@@ -3981,6 +4014,11 @@
     },
     {
      "date": "2026-11-29",
+     "uniques": 0,
+     "etat": "erreur"
+    },
+    {
+     "date": "2026-11-30",
      "uniques": 0,
      "etat": "erreur"
     }
